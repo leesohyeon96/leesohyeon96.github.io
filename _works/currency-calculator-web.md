@@ -1,6 +1,6 @@
 ---
 layout: works-single
-title: Currency Calculator (환율 계산기)
+title: "[서비스 종료] Currency Calculator (환율 계산기)"
 lang: ko
 permalink: /ko/works/currency-calculator-web
 category: 완료된 프로젝트
@@ -25,7 +25,7 @@ description1:
   text1: >
     여행자를 위한 다중 통화 환율 계산기. 실시간 환율 조회와 나라·박수·여행 스타일에 맞는 AI 여행 팁을 제공한다. 한국어·영어·일본어·스페인어·중국어 5개 언어를 지원한다.
     <br/><br/>
-    <a href="https://currency-calculator-web.vercel.app/" target="_blank">🌐 서비스 바로가기</a>
+    <strong>⚠️ 서비스 종료</strong> — 이 서비스는 종료되었습니다. 코드는 비공개 저장소에 보관 중입니다.
 
 description2:
   show: yes

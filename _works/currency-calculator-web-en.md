@@ -1,6 +1,6 @@
 ---
 layout: works-single
-title: Currency Calculator
+title: "[Service Discontinued] Currency Calculator"
 lang: en
 permalink: /en/works/currency-calculator-web
 category: Completed Projects
@@ -25,7 +25,7 @@ description1:
   text1: >
     A multi-currency calculator for travelers. Provides real-time exchange rates and AI-powered travel tips tailored by country, nights, and travel style. Supports 5 languages — Korean, English, Japanese, Spanish, and Chinese.
     <br/><br/>
-    <a href="https://currency-calculator-web.vercel.app/" target="_blank">🌐 Live Demo</a>
+    <strong>⚠️ Service Discontinued</strong> — This service has been discontinued. The code is kept in a private repository.
 
 description2:
   show: yes
