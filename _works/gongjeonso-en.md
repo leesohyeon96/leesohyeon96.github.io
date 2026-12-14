@@ -36,10 +36,10 @@ description1:
     <a href="https://gongjeonso.vercel.app/" target="_blank">🌐 gongjeonso.vercel.app</a>
   text2: >
     <strong>Design</strong><br/>
-    Cream (#FAF8F4) base with terracotta (#B4552F) accents and plenty of whitespace. Diagrams are generated as SVG at build time, so the first screen renders without a single image file, and the seven themes (default, dark, spring, summer, autumn, christmas) only swap color tokens.
+    Cream (#FAF8F4) base with terracotta (#B4552F) accents and plenty of whitespace. Diagrams are generated as SVG at build time, so the first screen renders without a single image file, and the theme options (default, dark, spring, summer, autumn, christmas) only swap color tokens.
     <br/><br/>
     <strong>Scale</strong><br/>
-    8,200 lines in the build script, 2,471 in the verification script, 14 browser check scripts. 84 technical interview questions, 26 behavioral questions, 66 agencies, and up to 15 issues added per day.
+    84 technical interview questions, 26 behavioral questions, 66 agencies, and up to 15 issues added per day. The last 30 days of issues stay browsable by date.
 
 description2:
   show: yes
@@ -66,7 +66,7 @@ description3:
     The data is five JSON files, and the build script renders them into HTML. The nightly job commits both the JSON and the HTML, and Vercel deploys it. For one person, a server and a database add billing and failure points, so only the two numbers that need persistence, likes and visits, live in Supabase, where direct writes are denied and two RPCs are the only way to change a value.
     <br/><br/>
     <strong>Generated content has to pass checks before it ships</strong><br/>
-    Publishing whatever an outside AI returns turns a wrong value into a live page. The response schema is fixed, issues that repeat the last 7 days and questions that duplicate existing ones are rejected, and when a response still fails validation the previous data stays. The build check (verify.py) covers tags, color contrast, SVG coordinates, leaked personal data, and the actual rendered width of titles and summaries. Any failure stops the commit, so the previous page remains live.
+    Publishing whatever an outside AI returns turns a wrong value into a live page. The response schema is fixed, issues that repeat the last 7 days and questions that duplicate existing ones are rejected, and a response that still fails validation leaves the previous data in place. The build check (verify.py) covers tags, color contrast, SVG coordinates, leaked personal data, and the actual rendered width of titles and summaries. Any failure stops the commit, so the previous page remains live.
     <br/><br/>
     <strong>First load went from 11.8MB to 0.8MB</strong><br/>
     One whiteboard illustration was base64-copied into 126 issue detail views, costing 6.5MB, and past issues, the agency DB, and interview cards all sat in one file. Google Search Console failing to read an 11MB page is what surfaced it. The image became a single file and everything below the first screen moved into part files that are inserted in place when the page loads. If it grows again, the build warns at 1MB and fails past 1.5MB.
