@@ -49,7 +49,8 @@ layout: default
           {% else %}
             {% assign current_lang = 'en' %}
           {% endif %}
-          {% for work in site.works %}
+          {% assign sorted_works = site.works | sort: 'order' %}
+          {% for work in sorted_works %}
             <!-- {{ work.name }}: lang={{ work.lang }}, current_lang={{ current_lang }} -->
             {% if work.lang == current_lang %}
             <div class="works-col col-xs-12 col-sm-12 col-md-12 col-lg-12 sorting-{{ work.category_slug }}">

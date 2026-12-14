@@ -2,6 +2,7 @@
 layout: works-single
 title: 놓치지마 (Nochijima)
 lang: ko
+order: 2
 permalink: /ko/works/nochijima
 category: 진행중인 프로젝트
 category_slug: on-going-projects

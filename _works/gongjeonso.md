@@ -2,6 +2,7 @@
 layout: works-single
 title: 공전소 (공기업 전산직 연구소)
 lang: ko
+order: 1
 permalink: /ko/works/gongjeonso
 category: 진행중인 프로젝트
 category_slug: on-going-projects

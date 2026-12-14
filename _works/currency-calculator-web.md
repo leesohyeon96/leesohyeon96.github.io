@@ -2,6 +2,7 @@
 layout: works-single
 title: "[서비스 종료] Currency Calculator (환율 계산기)"
 lang: ko
+order: 3
 permalink: /ko/works/currency-calculator-web
 category: 완료된 프로젝트
 category_slug: completed-projects

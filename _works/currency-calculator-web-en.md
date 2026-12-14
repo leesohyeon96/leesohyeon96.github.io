@@ -2,6 +2,7 @@
 layout: works-single
 title: "[Service Discontinued] Currency Calculator"
 lang: en
+order: 3
 permalink: /en/works/currency-calculator-web
 category: Completed Projects
 category_slug: completed-projects

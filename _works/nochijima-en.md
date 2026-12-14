@@ -2,6 +2,7 @@
 layout: works-single
 title: Nochijima
 lang: en
+order: 2
 permalink: /en/works/nochijima
 category: Ongoing Projects
 category_slug: on-going-projects

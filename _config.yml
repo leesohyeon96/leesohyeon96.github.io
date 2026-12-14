@@ -71,16 +71,6 @@ collections:
   works:
     output: true
     permalink: "/:collection/:name"
-    # 프로젝트 목록 노출 순서 (최신순). 여기 없는 글은 뒤에 파일명 순으로 붙습니다.
-    order:
-      - gongjeonso.md
-      - gongjeonso-en.md
-      - nochijima.md
-      - nochijima-en.md
-      - currency-calculator-web.md
-      - currency-calculator-web-en.md
-      - payment-by-tosspayments.md
-      - payment-by-tosspayments-en.md
   sub:
     output: true
     permalink: "/:collection/:name"

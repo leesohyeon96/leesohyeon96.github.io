@@ -3,6 +3,7 @@ layout: works-single
 published: false
 title: 토스페이먼츠 결제 연동 데모
 lang: ko
+order: 4
 permalink: /ko/works/payment-by-tosspayments
 category: 완료된 프로젝트
 category_slug: completed-projects

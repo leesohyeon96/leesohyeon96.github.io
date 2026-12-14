@@ -2,6 +2,7 @@
 layout: works-single
 title: Gongjeonso (public IT career hub)
 lang: en
+order: 1
 permalink: /en/works/gongjeonso
 category: Ongoing Projects
 category_slug: on-going-projects
