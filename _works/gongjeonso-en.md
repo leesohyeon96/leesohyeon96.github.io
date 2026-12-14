@@ -50,20 +50,17 @@ description2:
     <br/><br/>
     <strong>IT issues</strong><br/>
     Up to 15 public-sector IT and security articles per day, chosen so the last 7 days do not repeat. Each issue gets an explanation that runs background, problem, conclusion, a PT whiteboard (diagram, three key points, one-line takeaway), and model answers for PT, technical, and behavioral questions. The last 30 days stay browsable by date.
-  text2: >
-    <strong>Technical interview, 84 questions</strong><br/>
-    Ten fields (DB, security, network, Java/Spring, failure and DR, and more). Each card holds a conclusion-first answer in three lines, term definitions, three follow-up questions with model answers. Three new questions are added daily after the hand-written set.
     <br/><br/>
     <strong>Behavioral interview, 26 questions</strong><br/>
     Five categories: public ethics, conflict and collaboration, problem solving and failure, motivation, security awareness. Answers are structured to state the conclusion first.
-    <br/><br/>
+  text2: >
+    <strong>Technical interview, 84 questions</strong><br/>
+    Ten fields (DB, security, network, Java/Spring, failure and DR, and more). Each card holds a conclusion-first answer in three lines, term definitions, three follow-up questions with model answers. Three new questions are added daily after the hand-written set.
     <strong>Agency DB, 66 public institutions</strong><br/>
     Certificate requirements, written test or coding test format, and interview stages per agency, with a three-row filter to narrow them down. Agencies currently accepting applications get a badge that leads to the posting. Values that the original posting does not state are left blank rather than filled in.
 
 description3:
   title: Design Decisions
-  githubgist_url: https://gongjeonso.vercel.app/
-  text1: 🌐 gongjeonso.vercel.app
   text2: >
     <strong>No server</strong><br/>
     The data is five JSON files, and the build script renders them into HTML. The nightly job commits both the JSON and the HTML, and Vercel deploys it. For one person, a server and a database add billing and failure points, so only the two numbers that need persistence, likes and visits, live in Supabase, where direct writes are denied and two RPCs are the only way to change a value.
